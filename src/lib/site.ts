@@ -6,7 +6,7 @@ export const site = {
   fullName: "Associated Reserve Planners of Canada Inc.",
   shortName: "ARPC",
   domain: "arpc.ca",
-  url: "https://arpc.ca",
+  url: "https://www.arpc.ca",
   phone: "(250) 860-4400",
   phoneHref: "tel:+12508604400",
   /** Shown on the site. Form messages go to QUOTE_TO (Vercel setting), or this address if that isn't set. */
